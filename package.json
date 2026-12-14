@@ -1,0 +1,1 @@
+{"name":"bionova-invoice","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22.13"},"description":"BioNOVA A5 HTML invoice and authenticated SQLite accounting module","scripts":{"test":"node --test tests/*.test.mjs"}}
